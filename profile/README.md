@@ -1,49 +1,50 @@
-# TeethakingBuilds
+# NexaForge
 
-> Building open-source Web3 infrastructure — access control, grants, and bounties on Stellar and Base.
+> Building Stellar savings, allowances and access control — open-source, non-custodial, made for everyday money.
 
 ---
 
-## What we build
+## LumenVault — goal-pocket savings + family allowance wallet
 
-We ship protocol-level tooling for the decentralized web. Our focus is on making on-chain coordination — authorization, grants, milestones, and payments — accessible, transparent, and trustless.
+Named pockets for rent, school fees and business stock, with targets and lock-until dates. Allowance pockets with per-period caps for family and team. Round-up savings, add-only family support links, emergency unlock with a 24-hour wait, and SEP-24 NGN off-ramp on the roadmap. Non-custodial: your keys stay on your device.
 
-### Keygate — capability-based access control for Soroban
+- Live demo: https://teethakingbuilds.github.io/LumenVault/
+- Repo: [LumenVault](https://github.com/TeethakingBuilds/LumenVault)
+
+## Keygate — capability-based access control for Soroban
+
+Grant an app or agent a spending card, not your keys: per-payment cap, daily cap, allowlist and expiry enforced on-chain, instant revoke.
 
 | Repo | What it does | Stack |
-|------|--------------|-------|
-| [keygate-contracts](https://github.com/TeethakingBuilds/keygate-contracts) | Capability registry, policy rules, latching circuit breaker, and m-of-n multisig relay | Rust · Soroban |
-| [keygate-server](https://github.com/TeethakingBuilds/keygate-server) | Read-only decision server that mirrors on-chain capabilities from Soroban events and answers authorization queries, failing closed | TypeScript |
-| [keygate-client](https://github.com/TeethakingBuilds/keygate-client) | SDK to build contract calls, sign authorizations, and verify a server decision before trusting it | TypeScript |
+|---|---|---|
+| [keygate-contracts](https://github.com/TeethakingBuilds/keygate-contracts) | Capability registry, policy rules, latching circuit breaker, m-of-n multisig relay | Rust · Soroban |
+| [keygate-server](https://github.com/TeethakingBuilds/keygate-server) | Read-only decision service mirroring on-chain capabilities from Soroban events | TypeScript |
+| [keygate-client](https://github.com/TeethakingBuilds/keygate-client) | SDK to build contract calls, sign auth entries, and verify a capability before trusting it | TypeScript |
+| [keygate-for-agents](https://github.com/TeethakingBuilds/keygate-for-agents) | Capability-guarded x402 agent payments wallet | TypeScript · Soroban |
 
-### Grants and bounties
+## Also building
 
-| Repo | What it does | Stack | Chain |
-|------|--------------|-------|-------|
-| [GrantStream](https://github.com/TeethakingBuilds/GrantStream) | On-chain grant milestone disbursement. Funders lock funds and release them as grantees hit verifiable milestones | Solidity · React · Rust | Base |
-| [BountyHex](https://github.com/TeethakingBuilds/BountyHex) | Trustless, automated open-source bounty protocol | Soroban · JavaScript | Stellar |
+| Repo | What it does | Chain |
+|---|---|---|
+| [GrantStream](https://github.com/TeethakingBuilds/GrantStream) | On-chain grant milestone disbursement — funders lock funds and release them as grantees hit verifiable milestones | Base |
+| [BountyHex](https://github.com/TeethakingBuilds/BountyHex) | Trustless, automated open-source bounty protocol | Stellar |
 
 ---
 
 ## Tech stack
 
 ```
-Rust · Soroban SDK · axum · clap
-TypeScript · Node.js · React · Vite
-Solidity · Hardhat · ethers.js · wagmi
-IPFS · Pinata
+Rust · Soroban SDK · TypeScript · Node.js · React · Vite
+Solidity · Hardhat · ethers.js
 Stellar · Base
 ```
 
----
-
 ## Open source
 
-Repos are open for contributions (Apache-2.0 for Keygate, MIT for the rest). We actively participate in:
+We actively participate in:
 
-- **Drips Wave** — open source funding program
-- **Stellar ecosystem** — Soroban contract contributions
-- **ETH hackathons** — Base, ETHGlobal, and ecosystem sprints
+- **Drips Wave** — open-source funding program
+- **Stellar ecosystem** — community contributions
 
 Want to contribute? Pick up any open issue tagged `good first issue` or `help wanted`.
 
@@ -52,8 +53,6 @@ Want to contribute? Pick up any open issue tagged `good first issue` or `help wa
 ## Get in touch
 
 - GitHub: [@teethaking](https://github.com/teethaking)
-- Built on Stellar 🌟 · Base 🔵
-
----
+- Built on Stellar ⭐
 
 Every line of code ships toward a more trustless, open internet.
