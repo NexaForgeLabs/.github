@@ -8,7 +8,7 @@
 
 Named pockets for rent, school fees and business stock, with targets and lock-until dates. Allowance pockets with per-period caps for family and team. Round-up savings, add-only family support links, emergency unlock with a 24-hour wait, and SEP-24 NGN off-ramp on the roadmap. Non-custodial: your keys stay on your device.
 
-- Live demo: https://nexaforge-lumenvault.vercel.app
+- Live demo: https://veyra-stellar.vercel.app
 - Repo: [VEYRA](https://github.com/NexaForgeLabs/VEYRA)
 
 ## Keygate — capability-based access control for Soroban
