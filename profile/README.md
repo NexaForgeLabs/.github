@@ -15,12 +15,14 @@ Named pockets for rent, school fees and business stock, with targets and lock-un
 
 Grant an app or agent a spending card, not your keys: per-payment cap, daily cap, allowlist and expiry enforced on-chain, instant revoke.
 
-| Repo | What it does | Stack |
+One monorepo: [keygate](https://github.com/NexaForgeLabs/keygate)
+
+| Path | What it does | Stack |
 |---|---|---|
-| [keygate-contracts](https://github.com/NexaForgeLabs/keygate-contracts) | Capability registry, policy rules, latching circuit breaker, m-of-n multisig relay | Rust · Soroban |
-| [keygate-server](https://github.com/NexaForgeLabs/keygate-server) | Read-only decision service mirroring on-chain capabilities from Soroban events | TypeScript |
-| [keygate-client](https://github.com/NexaForgeLabs/keygate-client) | SDK to build contract calls, sign auth entries, and verify a capability before trusting it | TypeScript |
-| [keygate-for-agents](https://github.com/NexaForgeLabs/keygate-for-agents) | Capability-guarded x402 agent payments wallet | TypeScript · Soroban |
+| [contracts/](https://github.com/NexaForgeLabs/keygate/tree/main/contracts) | Capability registry, policy rules, latching circuit breaker, m-of-n multisig relay, agent policy | Rust · Soroban |
+| [packages/server](https://github.com/NexaForgeLabs/keygate/tree/main/packages/server) | Read-only decision service mirroring on-chain capabilities from Soroban events | TypeScript |
+| [packages/client](https://github.com/NexaForgeLabs/keygate/tree/main/packages/client) | SDK to build contract calls, sign auth entries, and verify a capability before trusting it | TypeScript |
+| [apps/wallet](https://github.com/NexaForgeLabs/keygate/tree/main/apps/wallet) | Capability-guarded x402 agent payments wallet | TypeScript · Soroban |
 
 ## Also building
 
